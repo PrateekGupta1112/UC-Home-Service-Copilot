@@ -1,0 +1,55 @@
+test_api_sends_question_answer_to_gemini (test_conversation.TestConversation.test_api_sends_question_answer_to_gemini) ... ok
+test_hazard_overrides_clarification (test_conversation.TestConversation.test_hazard_overrides_clarification) ... ok
+test_invalid_context (test_conversation.TestConversation.test_invalid_context) ... ok
+test_invalid_question_fallback_drops_mismatched_choices (test_conversation.TestConversation.test_invalid_question_fallback_drops_mismatched_choices) ... ok
+test_missing_wins_over_model_problem_route (test_conversation.TestConversation.test_missing_wins_over_model_problem_route) ... ok
+test_no_guidance_means_no_recommendation (test_conversation.TestConversation.test_no_guidance_means_no_recommendation) ... ok
+test_quote_no_cta_even_if_need_present (test_conversation.TestConversation.test_quote_no_cta_even_if_need_present) ... ok
+test_recommend_after_clarity (test_conversation.TestConversation.test_recommend_after_clarity) ... ok
+test_repeated_question_stops_without_cta (test_conversation.TestConversation.test_repeated_question_stops_without_cta) ... ok
+test_safety_answer_not_omitted (test_conversation.TestConversation.test_safety_answer_not_omitted) ... ok
+test_second_dynamic_question (test_conversation.TestConversation.test_second_dynamic_question) ... ok
+test_three_question_limit (test_conversation.TestConversation.test_three_question_limit) ... ok
+test_web_passes_context (test_conversation.TestConversation.test_web_passes_context) ... ok
+test_budget (test_tools.TestAgent.test_budget) ... ok
+test_diagnostic_codes (test_tools.TestAgent.test_diagnostic_codes) ... ok
+test_fail_closed_api (test_tools.TestAgent.test_fail_closed_api) ... ok
+test_image (test_tools.TestAgent.test_image) ... ok
+test_invalid_plan (test_tools.TestAgent.test_invalid_plan) ... ok
+test_missing_key (test_tools.TestAgent.test_missing_key) ... ok
+test_mock_api (test_tools.TestAgent.test_mock_api) ... ok
+test_model_safety_override (test_tools.TestAgent.test_model_safety_override) ... ok
+test_no_need (test_tools.TestAgent.test_no_need) ... ok
+test_present_without_evidence (test_tools.TestAgent.test_present_without_evidence) ... ok
+test_problem (test_tools.TestAgent.test_problem) ... ok
+test_quote_match (test_tools.TestAgent.test_quote_match) ... ok
+test_quote_mismatch (test_tools.TestAgent.test_quote_mismatch) ... ok
+test_quote_missing (test_tools.TestAgent.test_quote_missing) ... ok
+test_redaction (test_tools.TestAgent.test_redaction) ... ok
+test_unclear (test_tools.TestAgent.test_unclear) ... ok
+test_unsupported (test_tools.TestAgent.test_unsupported) ... ok
+test_urgent_no_ai (test_tools.TestAgent.test_urgent_no_ai) ... ok
+test_auto_mode_without_quote_prefix (test_v5.TestV5.test_auto_mode_without_quote_prefix) ... ok
+test_confidence_route (test_v5.TestV5.test_confidence_route) ... ok
+test_hazard_overrides_confidence (test_v5.TestV5.test_hazard_overrides_confidence) ... ok
+test_image_accepted_but_not_sent_for_immediate_hazard (test_v5.TestV5.test_image_accepted_but_not_sent_for_immediate_hazard) ... ok
+test_image_context_observation (test_v5.TestV5.test_image_context_observation) ... ok
+test_oversize_image_rejected (test_v5.TestV5.test_oversize_image_rejected) ... ok
+test_quote_difference (test_v5.TestV5.test_quote_difference) ... ok
+test_specialised_gate_even_if_model_misroutes (test_v5.TestV5.test_specialised_gate_even_if_model_misroutes) ... ok
+test_consent (test_web.TestWeb.test_consent) ... ok
+test_error (test_web.TestWeb.test_error) ... ok
+test_followup (test_web.TestWeb.test_followup) ... ok
+test_quote (test_web.TestWeb.test_quote) ... ok
+test_safety (test_web.TestWeb.test_safety) ... ok
+test_static (test_web.TestWeb.test_static) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.267s
+
+OK
+
+Browser smoke: PASS (offline bridge, mocked Gemini)
+V5 browser smoke: PASS (oversize guard, photo preview, image evidence, reset, confidence)
+Python compile and JavaScript syntax: PASS
+Live Gemini / hosted app: NOT TESTED

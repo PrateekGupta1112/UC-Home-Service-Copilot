@@ -1,0 +1,38 @@
+{
+  "plumbing": {
+    "label": "Plumbing",
+    "scope": "Ask about inspection of the reported water-flow, leak or fixture problem. The precise cause and required parts need confirmation.",
+    "questions": [
+      "Where is the issue located, and when did it start?",
+      "Can the provider inspect the existing fittings before deciding between repair and replacement?",
+      "Which labour, materials and visit charges are included?"
+    ],
+    "source_title": "EPA WaterSense — Home Maintenance",
+    "source_url": "https://www.epa.gov/watersense/home-maintenance",
+    "reference_note": "General household leak and maintenance information; not an Indian price benchmark or UC service specification."
+  },
+  "electrical": {
+    "label": "Electrical",
+    "scope": "A qualified electrician should assess the reported requirement. Familiarity with an existing wiring layout and suitability for the exact job must be confirmed.",
+    "questions": [
+      "What work is required? Describe the existing wiring only from information you already have; do not open or touch electrical equipment.",
+      "Can the provider assess the existing wiring and confirm suitability before work begins?",
+      "How will scope, parts and charges be agreed?"
+    ],
+    "source_title": "Electrical Safety Foundation International — Electrical Safety Dos",
+    "source_url": "https://www.esfi.org/electrical-safety-dos/",
+    "reference_note": "General electrical warning signs and professional assessment guidance; not a UC capability guarantee."
+  },
+  "ac": {
+    "label": "AC servicing and repair",
+    "scope": "Clarify whether the concern is a reported fault or scheduled maintenance. Check the appliance manufacturer's maintenance instructions and ask a qualified provider to confirm the scope.",
+    "questions": [
+      "What symptoms, if any, have you noticed, and when did they begin?",
+      "What is the appliance type, and is maintenance actually due according to its manufacturer?",
+      "Which inspection, labour and materials would be covered?"
+    ],
+    "source_title": "US Department of Energy — Energy-Saving Hacks To Beat the Summer Heat",
+    "source_url": "https://www.energy.gov/indianenergy/articles/energy-saving-hacks-beat-summer-heat",
+    "reference_note": "General maintenance guidance; not a maintenance schedule for the customer's appliance or a UC service specification."
+  }
+}
